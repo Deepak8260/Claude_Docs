@@ -1,0 +1,6 @@
+# Ignore Microsoft Word documents
+*.doc
+*.docx
+
+# (Optional) Ignore Word temporary files
+~$*.doc*
